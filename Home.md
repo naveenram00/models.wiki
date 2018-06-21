@@ -47,3 +47,5 @@ This command fixes network communication issues with the command in the tutorial
 Had to use :  sudo nvidia-docker run -p 8888:8888 -w /usr/src -v ~/notebooks:/usr/src redaboumahdi/image_processing:gpu jupyter notebook --allow-root
 
 This binds a folder on the ubuntu machiine with the src folder in the container. Created a jupyter notebook file on localhost which appeared in the ubuntu filesystem!!!
+
+I figured this out by adapting the commands in this article (https://www.dataquest.io/blog/docker-data-science/), but this might not be useful now that we know how to do it.
