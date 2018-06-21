@@ -1,5 +1,24 @@
 Welcome to the models wiki!
 
+# Ubuntu
+follow this guide: 
+http://dailylinuxuser.com/2015/11/how-to-install-ubuntu-linux-alongside.html
+
+When you get to the shrink disk step, create about 160 GB of space for the ubuntu machine
+
+IMPORTANT: When you get to the "Installation Type" page of the installer, make sure to click "Something Else" to specify the proper drive partitions
+
+The partitions should be as follows:
+
+500 MB for... I don't remember exactly what it was called. One of the last options.
+
+~12 GB Swap Area
+
+~150 GB File system
+
+REALLY IMPORTANT: make sure the installation device is set to the usb, otherwise it won't be able to run the installation.
+
+
 # NVIDIA drivers and CUDA Toolkit
 
 Followed installation instructions on (https://medium.com/@taylordenouden/installing-tensorflow-gpu-on-ubuntu-18-04-89a142325138)
@@ -19,4 +38,10 @@ Tried running the container at https://hub.docker.com/r/tensorflow/tensorflow/
 
 It worked but we decided to run the code at https://blog.sicara.com/tensorflow-gpu-opencv-jupyter-docker-10705b6cd1d to download the image locally
 
-Got to step "git clone https://githucate with github for some reasonb.com/datitran/object_detector_app.git && cd object_detector_app/" doesn't work because bash can't communicate with github for some reason
+when you get to step "sudo docker run -p 8888:8888 --device /dev/video0 --env="DISPLAY" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" -it image_processing bash" run instead "sudo nvidia-docker run -p 8888:8888 --device /dev/video0 --env="DISPLAY" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" -it redaboumahdi/image_processing bash"
+
+Then close and run: "nvidia-docker run -it --privileged --net="host" --rm redaboumahdi/image_processing bash"
+
+This command fixes network communication issues with the command in the tutorial. Now run "apt-get update" to test if the container is communicating with the internet.
+
+
