@@ -54,7 +54,14 @@ Test it out by creating a new notebook then checking the ubuntu folder you linke
 
 I figured this out by adapting the commands in this article (https://www.dataquest.io/blog/docker-data-science/), but this might not be useful now that we know how to do it.
 
+Once you run the container you're going to have a browser with Jupyter and a terminal showing the logs from what yo're doing in the browser. If you want to run code and do other bash actions you're going to have to open another terminal (ctrl+T) then enter "docker stats" to get the container id of the container then "docker exec -it <CONTAINER ID> bash"
+thi will open another bash which can run the code you edit in Jupyter.
 
+Try it out:
+
+Open the container, open the link to Jupyter, open another terminal and start up a bash for the container. Create a new python file "touch test.py"
+
+wait a few seconds and it should appear in the jupyter window. now you can test it out. enter "import tensorflow as tf" and any other testing code {hellow world or something). Save. in the bash window run the program using "python test.py" Hopefully no errors...
 Suggested workflow:
 
-clone github code into the linked ubuntu folder. Open in container (in jupyter), edit, run in jupyter terminal (new->terminal), commit changes back to github through ubuntu bash
+clone github code into the linked ubuntu folder. Open in container (in jupyter), edit, run in another terminal (with the container opened, commit changes back to github through ubuntu bash
