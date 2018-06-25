@@ -65,3 +65,9 @@ wait a few seconds and it should appear in the jupyter window. now you can test 
 Suggested workflow:
 
 clone github code into the linked ubuntu folder. Open in container (in jupyter), edit, run in another terminal (with the container opened, commit changes back to github through ubuntu bash
+
+# Complete docker command
+
+This docker command combines several of the previous docker commands I found on various websites. It sets the ports, work directory, network connection, bound folder, jupyter, etc. this should be you're go to for starting the docker container.
+
+sudo nvidia-docker run -it --privileged --net="host" --rm -p 8888:8888 -w /usr/src -v ~/repos:/usr/src redaboumahdi/image_processing:gpu jupyter notebook --allow-root
