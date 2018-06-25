@@ -44,9 +44,9 @@ Then close and run: "nvidia-docker run -it --privileged --net="host" --rm redabo
 
 This command fixes network communication issues with the command in the tutorial. Now run "apt-get update" to test if the container is communicating with the internet.
 
-Make a folder that can be linked to a folder in the container. I called mine notebooks and located it at ~/notebooks this can be changed later. (if you called yours something else adjust the code below to reflect your name and filepath)
+Make a folder that can be linked to a folder in the container. I called mine notebooks and located it at ~/repos this can be changed later. (if you called yours something else adjust the code below to reflect your name and filepath)
 
-Had to use :  sudo nvidia-docker run -p 8888:8888 -w /usr/src -v ~/notebooks:/usr/src redaboumahdi/image_processing:gpu jupyter notebook --allow-root
+Had to use :  sudo nvidia-docker run -p 8888:8888 -w /usr/src -v ~/repos:/usr/src redaboumahdi/image_processing:gpu jupyter notebook --allow-root
 
 This binds a folder on the ubuntu machiine with the src folder in the container. Created a jupyter notebook file on localhost which appeared in the ubuntu filesystem!!!
 
