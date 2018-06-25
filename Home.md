@@ -1,4 +1,4 @@
-Welcome to the models wiki!
+Welcome to the models wiki! below areinstructions on how to install Ubuntu, CUDA, Docker, and Tensoflow the way I did.
 
 # Ubuntu
 follow this guide: 
