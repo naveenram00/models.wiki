@@ -1,7 +1,7 @@
 Welcome to the models wiki! below areinstructions on how to install Ubuntu, CUDA, Docker, and Tensoflow the way I did.
 
 # Ubuntu
-follow this guide: 
+follow this guide (start at the shrink step): 
 http://dailylinuxuser.com/2015/11/how-to-install-ubuntu-linux-alongside.html
 
 When you get to the shrink disk step, create about 160 GB of space for the ubuntu machine
@@ -10,7 +10,7 @@ IMPORTANT: When you get to the "Installation Type" page of the installer, make s
 
 The partitions should be as follows:
 
-500 MB for... I don't remember exactly what it was called. One of the last options.
+500 MB for... I don't remember exactly what it was called. One of the last options. I think it was like ext4 something. If I’m not there text me a pic of the options
 
 ~12 GB Swap Area
 
