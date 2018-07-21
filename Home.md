@@ -76,3 +76,8 @@ docker run -it     --env="DISPLAY"     --env="QT_X11_NO_MITSHM=1"     --volume="
 --
 
 alias tfcon='sudo nvidia-docker run -it --privileged --net="host" --rm -p 8888:8888 -w /usr/src -v ~/repos:/usr/src redaboumahdi/image_processing:gpu jupyter notebook --allow-root'
+
+----
+
+docker run -ti --rm        -e DISPLAY=$DISPLAY        -v /tmp/.X11-unix:/tmp/.X11-unix    --privileged --net="host" --rm -p 8888:8888 -w /usr/src -v ~/repos:/usr/src naveenram00/lego_container jupyter notebook --allow-root
+
